@@ -14,8 +14,8 @@ A comprehensive Laravel package for handling file operations with support for bo
 
 ## Requirements
 
-- PHP >= 8.0
-- Laravel >= 8.0
+- PHP >= 8.1
+- Laravel >= 9.0
 - ImageMagick extension (optional, for image compression)
 
 ## Installation
