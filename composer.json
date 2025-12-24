@@ -1,0 +1,60 @@
+{
+    "name": "gungcahyadipp/file-service",
+    "description": "A Laravel package for handling file operations with support for local and S3 storage",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "file",
+        "storage",
+        "s3",
+        "upload",
+        "image-compression"
+    ],
+    "authors": [
+        {
+            "name": "Gung Cahyadi",
+            "email": "gungcahyadipp@gmail.com",
+            "homepage": "https://github.com/gungcahyadipp"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "illuminate/contracts": "^8.0|^9.0|^10.0|^11.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0",
+        "illuminate/filesystem": "^8.0|^9.0|^10.0|^11.0",
+        "symfony/http-foundation": "^5.0|^6.0|^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0|^10.0",
+        "orchestra/testbench": "^6.0|^7.0|^8.0|^9.0"
+    },
+    "suggest": {
+        "ext-imagick": "Required for image compression functionality"
+    },
+    "autoload": {
+        "psr-4": {
+            "GungCahyadiPP\\FileService\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "GungCahyadiPP\\FileService\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "GungCahyadiPP\\FileService\\Providers\\FileServiceProvider"
+            ],
+            "aliases": {
+                "FileService": "GungCahyadiPP\\FileService\\Facades\\FileService"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
